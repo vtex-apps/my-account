@@ -6,7 +6,7 @@ My Account allows customers to manage their personal information, passwords, add
 
 Orders and credit cards are the responsibility of two other apps that come by default with My Account: `vtex.my-orders-app` and `vtex.my-cards`.
 
-To extend My Account, we recommend that you **create your own VTEX IO app** that declares `vtex.my-account` as a dependency and uses the extension points described in the [Extending My Account](https://developers.vtex.com/docs/guides/vtex-io-extending-my-account) guide. Don't fork or modify the `vtex.my-account` app. For an example, see the [`my-account-extension-example`](https://github.com/vtex-apps/my-account/tree/master/my-account-extension-example) app in the app repository.
+To extend My Account, we recommend that you **create your own VTEX IO app** that declares `vtex.my-account` as a dependency and uses the extension points described in the [Extending My Account](https://developers.vtex.com/docs/guides/vtex-io-extending-my-account) guide. Don't fork or modify the `vtex.my-account` app. For an example, see the [`my-account-extension-example`](https://github.com/vtex-apps/my-account/tree/main/my-account-extension-example) app in the app repository.
 
 > ⚠️ VTEX doesn't offer support for a customized My Account page.
 
@@ -51,8 +51,6 @@ You can set props in the `my-account` block of your store theme. You don't need 
 | `blockDocument` | `boolean` | Disables editing the document field in the My Account profile form when the customer already has a document saved. | `undefined`   |
 
 > ℹ️ The document field, such as CPF (the Brazilian individual taxpayer registry number), is only blocked when the customer already has a document saved. If the document is empty, the field remains editable so customers can complete it.
-
-My Account passes the `blockDocument` prop to the `ProfileContainer` component of the [`vtex.profile-form`](https://github.com/vtex-apps/profile-form) app, which disables the field.
 
 ## Customization
 
